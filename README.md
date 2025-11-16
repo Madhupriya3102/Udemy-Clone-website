@@ -23,6 +23,6 @@ A clone-style layout inspired by Udemy with simple and elegant styling.
 - *CSS3*
 
 ## To Use
--clone the repository
+clone the repository
 -You guys can view here'''Udemy clone-link-
   
